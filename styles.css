@@ -1,0 +1,93 @@
+/* Reset básico */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Suaviza el desplazamiento a los anclajes */
+html { scroll-behavior: smooth; }
+
+/* Compensa la navbar fija (ajusta si cambias altura) */
+.content-offset { padding-top: 100px; }
+
+/* Asegura que los anclajes no queden ocultos por la navbar */
+section { scroll-margin-top: 100px; }
+
+/* ---------------------- Tipografía / bloques ---------------------- */
+.title {
+  color: #2c3e50;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 10px 0 20px;
+}
+
+.h2 {
+  color: #2c3e50;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 30px;
+}
+
+.h3 {
+  color: #2c3e50;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 1px;
+}
+
+.parrafo {
+  text-align: justify;
+  line-height: 1.6;
+  margin: 10px 0;
+  width: 95%;
+  margin-left: 20px;
+}
+
+/* Listas y separación */
+ul {
+  color: #2c3e50;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  margin-left: 70px;
+}
+.li { margin-bottom: 10px; margin-left: 30px; }
+
+hr {
+  border: none;
+  height: 1.5px;
+  background: linear-gradient(to right, #003049, #fcbf49, #003049);
+  margin: 30px 0;
+}
+
+/* Imagen de perfil */
+.profile-image {
+  display: block;             /* centra con margin auto */
+  margin: 15px auto;
+  border-radius: 50%;
+  border: 3px solid #003049;
+}
+
+/* Tablas (conserva tu estilo original) */
+table { width: auto; border-collapse: collapse; margin: 5px 0; background-color: rgb(208, 216, 224); }
+table th, table td { border: 1px solid #444; padding: 8px; }
+
+/* ---------------------- Navbar (Bootstrap) ---------------------- */
+/* Fondo degradado y contraste para una navbar de Bootstrap */
+.navbar {
+  background: linear-gradient(90deg, #003049, #1d3557) !important;
+}
+
+/* Links */
+.navbar-nav .nav-link { font-weight: bold; }
+.navbar-nav .nav-link:hover { color: #f77f00 !important; }
+
+/* Submenú (dropdown) personalizado */
+.dropdown-menu { background-color: #222; border: 0; }
+.dropdown-menu .dropdown-item { color: #fff; }
+.dropdown-menu .dropdown-item:hover { background-color: #f77f00; color: #fff; }
+
+/* ---------------------- Responsive ---------------------- */
+/* Adaptación para móviles con Bootstrap */
+@media (max-width: 768px) {
+  .navbar-nav { text-align: center; }
+  .navbar-nav .nav-link { padding: 1em 0.5em; }
+  ul { margin-left: 30px; } /* reduce sangría en móviles */
+}
